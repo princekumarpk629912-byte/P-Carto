@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>P-Carato | India Shopping Platform</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial;
+background:#ffffff;
+}
+
+header{
+background:#ffcc00;
+text-align:center;
+padding:15px;
+}
+
+header h1{
+margin:0;
+}
+
+nav{
+background:white;
+text-align:center;
+padding:10px;
+border-bottom:2px solid #ffcc00;
+}
+
+nav a{
+margin:0 15px;
+text-decoration:none;
+color:black;
+font-weight:bold;
+}
+
+.hero{
+text-align:center;
+padding:40px 20px;
+background:#fff8dc;
+}
+
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+padding:20px;
+}
+
+.card{
+background:white;
+padding:15px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+.card img{
+width:100%;
+height:180px;
+object-fit:cover;
+border-radius:5px;
+}
+
+.btn{
+background:#ffcc00;
+color:black;
+padding:8px 15px;
+text-decoration:none;
+border-radius:5px;
+display:inline-block;
+margin-top:10px;
+font-weight:bold;
+}
+
+footer{
+background:#ffcc00;
+text-align:center;
+padding:15px;
+margin-top:20px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<h1>P-Carato</h1>
+<p>Smart Shopping for India</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Shop</a>
+<a href="#">Contact</a>
+</nav>
+
+<section class="hero">
+<h2>Amazon Type Multi-Product Store</h2>
+<p>UPI & Cash on Delivery Available</p>
+</section>
+
+<section class="products">
+
+<!-- 20 PRODUCTS -->
+
+<script>
+for(let i=1;i<=20;i++){
+document.write(`
+<div class="card">
+<img src="https://via.placeholder.com/300x200?text=Product+${i}">
+<h3>Product ${i}</h3>
+<p>Price: ₹${i}99</p>
+<a href="https://wa.me/916299126539?text=Hello%20P-Carato,%20I%20want%20to%20buy%20Product%20${i}" class="btn">Buy Now</a>
+</div>
+`);
+}
+</script>
+
+</section>
+
+<footer>
+<p>Order on WhatsApp: 6299126539</p>
+<p>UPI available after confirmation</p>
+<p>Cash on Delivery Available</p>
+<p>© 2026 P-Carato.com</p>
+</footer>
+
+</body>
+</html>
